@@ -35,12 +35,3 @@ def proposal_delete(request, pk):
         instance.delete()
         return redirect('contest:list')
     return render(request, 'contest/form.html', context)
-
-
-ice_cream_edit = proposal_edit
-ice_cream_delete = proposal_delete
-
-
-
-ice_cream_edit = proposal_edit
-ice_cream_delete = proposal_delete
