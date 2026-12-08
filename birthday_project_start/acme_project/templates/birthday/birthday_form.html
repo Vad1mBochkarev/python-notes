@@ -1,14 +1,12 @@
 {% extends "base.html" %}
 {% load django_bootstrap5 %}
 
-<!-- templates/birthday/birthday.html -->
 {% block content %}
   <!-- Переносим тег with в самое начало блока content. -->
   {% with data=form.instance %}
-    {% if '/edit/' in request.path %}
-      <!-- Вместо form.instance подставляем data. -->
+    {% if "/edit/" in request.path %}
       <h1>Редактировать запись {{ data.pk }}</h1>
-    {% elif '/delete/' in request.path %}
+    {% elif "/delete/" in request.path %}
       <h1>Удалить запись {{ data.pk }}</h1>
     {% else %}
       <h1>Создать запись</h1>
