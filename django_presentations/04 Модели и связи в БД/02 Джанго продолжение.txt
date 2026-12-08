@@ -29,3 +29,6 @@ python manage.py dumpdata ice_cream.icecream -o ice_cream_icecream.json  Выг�
 
 
 
+
+
+
